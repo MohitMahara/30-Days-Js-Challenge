@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join the 30 Days of JavaScript Challenge by ChaiAurCode! Improve your JavaScript skills with daily coding challenges and Projects!" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <title>30 Days JS Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+    <h2>30 days JavaScript Challenge by &copy;<a href="https://courses.chaicode.com" target="_blank"
+        rel="noopener noreferrer">ChaiAurCode</a></h2>
+    <button id="take-quiz" class="quiz-toggle">Take Quiz</button>
+    </header>
+
+    <main id="challenges-container">
+        <!-- here cards dynamically inserted -->
+    </main>
+
+    <!-- Quiz Section -->
+    <section id="quiz-section" class="hidden">
+        <div id="quiz-container">
+            <h2>JavaScript Quiz</h2>
+            <div id="quiz-start">
+                <p>Test your JS knowledge with 10 quick questions. Click Start when you're ready.</p>
+                <button id="start-quiz">Start Quiz</button>
+            </div>
+
+            <div id="quiz-question-area" class="hidden">
+                <div id="question-count"></div>
+                <div id="question-text"></div>
+                <div id="options"></div>
+                <div class="quiz-controls">
+                    <button id="next-btn" disabled>Next</button>
+                    <button id="restart-btn" class="hidden">Restart</button>
+                </div>
+            </div>
+
+            <div id="quiz-result" class="hidden">
+                <h3>Your score: <span id="score"></span>/<span id="total"></span></h3>
+                <button id="try-again">Try Again</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="challenge-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <img id="challenge-img" src="" alt="Challenge Image">
+            <h3 id="challenge-title"></h3>
+            <p id="challenge-description"></p>
+            <button id="solve-it">View Video Solution</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="quiz.js"></script>
+</body>
+
+</html>
